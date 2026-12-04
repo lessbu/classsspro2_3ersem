@@ -1,0 +1,75 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="titulo">
+  <title id="titulo">Bolsa chica de fiesta en satÃ©n vino con cadena dorada</title>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdfaf3"/>
+      <stop offset=".6" stop-color="#f1e5d3"/>
+      <stop offset="1" stop-color="#e0cfb5"/>
+    </linearGradient>
+    <radialGradient id="luzEstudio" cx="28%" cy="14%" r="78%">
+      <stop offset="0" stop-color="#fffdf8" stop-opacity=".92"/>
+      <stop offset=".55" stop-color="#fffdf8" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#fffdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sat" x1="0" y1="0" x2="1" y2=".35">
+      <stop offset="0" stop-color="#4a0f20"/>
+      <stop offset=".16" stop-color="#7d2b45"/>
+      <stop offset=".32" stop-color="#b45c78"/>
+      <stop offset=".45" stop-color="#8a3350"/>
+      <stop offset=".6" stop-color="#c0708b"/>
+      <stop offset=".74" stop-color="#7a2741"/>
+      <stop offset=".88" stop-color="#5a172b"/>
+      <stop offset="1" stop-color="#360915"/>
+    </linearGradient>
+    <linearGradient id="satFlap" x1="0" y1="0" x2=".6" y2="1">
+      <stop offset="0" stop-color="#a34a66"/>
+      <stop offset=".45" stop-color="#7c2a44"/>
+      <stop offset="1" stop-color="#4a1020"/>
+    </linearGradient>
+    <linearGradient id="oro" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9b7419"/>
+      <stop offset=".2" stop-color="#f6e6ae"/>
+      <stop offset=".45" stop-color="#d3ac45"/>
+      <stop offset=".65" stop-color="#fbeec2"/>
+      <stop offset=".85" stop-color="#bd922f"/>
+      <stop offset="1" stop-color="#8d6613"/>
+    </linearGradient>
+    <filter id="sombra" x="-40%" y="-60%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="suave" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="grano" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="51"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="recorteCuerpo">
+      <path d="M104 222h192c22 0 24 22 25 36l4 42c1 20-16 30-35 30H110c-19 0-36-10-35-30l4-42c1-14 3-36 25-36z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#fondo)"/>
+  <rect width="400" height="400" fill="url(#luzEstudio)"/>
+  <ellipse cx="200" cy="338" rx="126" ry="15" fill="#4d2333" opacity=".24" filter="url(#sombra)"/>
+
+  <path d="M118 238C104 138 296 138 282 238" fill="none" stroke="#5b4312" stroke-width="8" stroke-linecap="round"/>
+  <path d="M118 238C104 138 296 138 282 238" fill="none" stroke="url(#oro)" stroke-width="4.6" stroke-linecap="round" stroke-dasharray="2 6.5"/>
+  <path d="M118 238C104 138 296 138 282 238" fill="none" stroke="#fff3c4" stroke-width="1.1" stroke-linecap="round" opacity=".5"/>
+
+  <path d="M104 222h192c22 0 24 22 25 36l4 42c1 20-16 30-35 30H110c-19 0-36-10-35-30l4-42c1-14 3-36 25-36z" fill="url(#sat)"/>
+  <g clip-path="url(#recorteCuerpo)">
+    <rect x="65" y="205" width="270" height="150" filter="url(#grano)" opacity=".08" style="mix-blend-mode:soft-light"/>
+    <path d="M120 242c40 18 120 18 160 0" fill="none" stroke="#ffe2ea" stroke-width="8" opacity=".2" filter="url(#suave)"/>
+    <path d="M138 252c26 10 98 10 124 0" fill="none" stroke="#fff" stroke-width="2.4" opacity=".24" filter="url(#suave)"/>
+    <path d="M126 300c30 10 118 10 148 0" fill="none" stroke="#2b0710" stroke-width="4" opacity=".16" filter="url(#suave)"/>
+  </g>
+  <path d="M108 236c52-18 132-18 184 0l-3 40c-52 18-126 18-178 0z" fill="url(#satFlap)"/>
+  <path d="M112 236c50-16 128-16 176 0" fill="none" stroke="#e2a5b7" stroke-width="1.4" opacity=".5"/>
+  <path d="M110 276c50 16 130 16 180 0" fill="none" stroke="#b3647c" stroke-width="1.3" stroke-dasharray="4 5" opacity=".6"/>
+  <rect x="183" y="252" width="34" height="23" rx="11" fill="url(#oro)"/>
+  <circle cx="200" cy="263" r="4.4" fill="#7e5b10"/>
+  <circle cx="200" cy="263" r="1.8" fill="#f9e8b1"/>
+  <path d="M126 244c6 26 6 50 10 70" fill="none" stroke="#ffe6ec" stroke-width="6" stroke-linecap="round" opacity=".18" filter="url(#suave)"/>
+  <path d="M272 240c-3 24-2 48 2 68" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" opacity=".22" filter="url(#suave)"/>
+</svg>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="bolsitopechocho: bolsas grandes, bolsas chicas y carteras seleccionadas. Tu estilo, en cada detalle.">
+  <meta name="theme-color" content="#5d1728">
+  <title>bolsitopechocho · Bolsas y carteras</title>
+  <link rel="icon" href="imagenes/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="salto-contenido" href="#catalogo">Saltar al catálogo</a>
+
+  <div class="barra-anuncio">
+    <p>Envío gratis en compras desde $1,500 MXN · Piezas seleccionadas una por una</p>
+  </div>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="marca" href="#inicio">
+        <img class="marca__logo" src="imagenes/logo.svg" alt="" width="54" height="54">
+        <span class="marca__texto">
+          <span class="marca__nombre">bolsito<em>pechocho</em></span>
+          <span class="marca__lema">Tu estilo, en cada detalle</span>
+        </span>
+      </a>
+
+      <nav class="navegacion" aria-label="Navegación principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#carrito">
+          Carrito
+          <span class="contador" id="contador-carrito">0</span>
+        </a>
+        <a href="#resumen">Resumen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="portada" aria-labelledby="titulo-portada">
+      <div class="contenedor portada__interior">
+        <div class="portada__texto">
+          <p class="etiqueta">Colección 2026</p>
+          <h1 id="titulo-portada">Bolsas y carteras que acompañan tu historia</h1>
+          <p class="portada__subtitulo">Tu estilo, en cada detalle.</p>
+          <p class="portada__descripcion">
+            Piezas elegantes, prácticas y atemporales para el día a día.
+            Elige entre bolsas grandes, bolsas chicas y carteras pensadas
+            para completar tu look.
+          </p>
+          <div class="portada__acciones">
+            <a class="boton boton--principal" href="#catalogo">Ver catálogo</a>
+            <a class="boton boton--fantasma" href="#carrito">Ir al carrito</a>
+          </div>
+          <ul class="portada__datos">
+            <li><strong>8</strong> piezas exclusivas</li>
+            <li><strong>3</strong> categorías</li>
+            <li><strong>100%</strong> en línea</li>
+          </ul>
+        </div>
+
+        <div class="portada__arte" aria-hidden="true">
+          <div class="portada__circulo"></div>
+          <img class="portada__imagen" src="imagenes/bolsa-grande-elegante.svg" alt="" width="400" height="400">
+          <div class="portada__tarjeta">
+            <span class="portada__tarjeta-etiqueta">Pieza destacada</span>
+            <span class="portada__tarjeta-nombre">Bolsa grande elegante</span>
+            <span class="portada__tarjeta-precio">$1,500.00 MXN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion catalogo" id="catalogo" aria-labelledby="titulo-catalogo">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <div>
+            <p class="etiqueta">Nuestra colección</p>
+            <h2 id="titulo-catalogo">Elige tu favorita</h2>
+          </div>
+          <p class="seccion__nota">Precios en pesos mexicanos · Existencias limitadas</p>
+        </div>
+
+        <div class="herramientas">
+          <div class="buscador">
+            <label class="sr-only" for="busqueda">Buscar producto por nombre</label>
+            <svg class="buscador__icono" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+              <path d="M16.5 16.5L21 21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+            </svg>
+            <input type="search" id="busqueda" name="busqueda" placeholder="Buscar por nombre..." autocomplete="off">
+          </div>
+
+          <div class="filtro">
+            <label for="filtro-categoria">Categoría</label>
+            <select id="filtro-categoria" name="categoria">
+              <option value="todas">Todas las categorías</option>
+              <option value="Bolsas grandes">Bolsas grandes</option>
+              <option value="Bolsas chicas">Bolsas chicas</option>
+              <option value="Carteras">Carteras</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="resultado-conteo" id="resultado-conteo" aria-live="polite"></p>
+
+        <div class="catalogo__grid" id="catalogo-grid"></div>
+
+        <div class="catalogo__vacio" id="catalogo-vacio" hidden>
+          <span class="catalogo__vacio-icono" aria-hidden="true">⌕</span>
+          <h3>No encontramos resultados</h3>
+          <p>Prueba con otro nombre o selecciona una categoría diferente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion carrito" id="carrito" aria-labelledby="titulo-carrito">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <div>
+            <p class="etiqueta">Tu selección</p>
+            <h2 id="titulo-carrito">Carrito de compras</h2>
+          </div>
+          <button class="boton boton--texto" id="vaciar-carrito" type="button">Vaciar carrito</button>
+        </div>
+
+        <p class="mensaje" id="mensaje-carrito" role="status" aria-live="polite" aria-atomic="true"></p>
+
+        <div class="carrito__interior">
+          <div class="carrito__panel">
+            <p class="carrito__vacio" id="carrito-vacio">
+              Tu carrito está vacío. Explora el catálogo y agrega tu pieza favorita.
+            </p>
+            <ul class="carrito__lista" id="carrito-lista"></ul>
+          </div>
+
+          <aside class="resumen-compra" aria-labelledby="titulo-compra">
+            <h3 id="titulo-compra">Resumen de compra</h3>
+
+            <dl class="resumen-compra__filas">
+              <div class="resumen-compra__fila">
+                <dt>Subtotal</dt>
+                <dd id="subtotal">$0.00 MXN</dd>
+              </div>
+              <div class="resumen-compra__fila">
+                <dt>Descuento <span id="descuento-etiqueta"></span></dt>
+                <dd id="descuento">-$0.00 MXN</dd>
+              </div>
+              <div class="resumen-compra__fila resumen-compra__fila--total">
+                <dt>Total</dt>
+                <dd id="total">$0.00 MXN</dd>
+              </div>
+            </dl>
+            <p class="resumen-compra__nota">Precios en pesos mexicanos (MXN).</p>
+
+            <div class="cupon">
+              <label for="cupon">Cupón de descuento</label>
+              <div class="cupon__campo">
+                <input type="text" id="cupon" name="cupon" placeholder="Ej. BELLA10" autocomplete="off">
+                <button class="boton boton--secundario" id="aplicar-cupon" type="button">Aplicar</button>
+              </div>
+              <p class="cupon__ayuda">Cupones válidos: BELLA10, BORSA15 y ESTILO20.</p>
+              <p class="mensaje" id="mensaje-cupon" role="status" aria-live="polite"></p>
+            </div>
+
+            <button class="boton boton--principal boton--bloque" id="finalizar-pedido" type="button">
+              Finalizar pedido
+            </button>
+            <p class="mensaje" id="mensaje-pedido" role="status" aria-live="polite"></p>
+
+            <div class="codigo-pedido" id="codigo-pedido" hidden>
+              <span class="codigo-pedido__etiqueta">Pedido confirmado</span>
+              <strong class="codigo-pedido__valor" id="codigo-pedido-valor"></strong>
+              <p>Guarda este código para dar seguimiento a tu compra.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion resumen" id="resumen" aria-labelledby="titulo-resumen">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <div>
+            <p class="etiqueta">Detalle del pedido</p>
+            <h2 id="titulo-resumen">Resumen por categoría</h2>
+          </div>
+          <p class="seccion__nota">Unidades y subtotal de tu selección</p>
+        </div>
+
+        <div class="tabla-envoltura" id="resumen-tabla-envoltura" hidden>
+          <table class="tabla-resumen">
+            <caption id="resumen-caption">Resumen del carrito actual</caption>
+            <thead>
+              <tr>
+                <th scope="col">Categoría</th>
+                <th scope="col">Unidades</th>
+                <th scope="col">Subtotal</th>
+              </tr>
+            </thead>
+            <tbody id="resumen-cuerpo"></tbody>
+            <tfoot id="resumen-pie"></tfoot>
+          </table>
+        </div>
+
+        <p class="resumen__vacio" id="resumen-vacio">
+          Agrega productos al carrito para ver el resumen por categoría.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__interior">
+      <div class="pie__marca">
+        <img src="imagenes/logo.svg" alt="" width="48" height="48">
+        <div>
+          <p class="pie__nombre">bolsitopechocho</p>
+          <p class="pie__lema">Tu estilo, en cada detalle.</p>
+        </div>
+      </div>
+      <nav class="pie__enlaces" aria-label="Enlaces del pie de página">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#carrito">Carrito</a>
+        <a href="#resumen">Resumen</a>
+        <a href="#inicio">Volver arriba</a>
+      </nav>
+      <p class="pie__credito">Proyecto académico · Programación 2 · 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

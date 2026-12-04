@@ -1,0 +1,72 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="titulo">
+  <title id="titulo">Bolsa grande tote de piel vino con textura</title>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdfaf3"/>
+      <stop offset=".62" stop-color="#f0e4d2"/>
+      <stop offset="1" stop-color="#ddcab0"/>
+    </linearGradient>
+    <radialGradient id="luzEstudio" cx="28%" cy="14%" r="78%">
+      <stop offset="0" stop-color="#fffdf8" stop-opacity=".9"/>
+      <stop offset=".55" stop-color="#fffdf8" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#fffdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="piel" x1="0" y1="0" x2="1" y2=".1">
+      <stop offset="0" stop-color="#42101d"/>
+      <stop offset=".2" stop-color="#6a2034"/>
+      <stop offset=".45" stop-color="#8f3b54"/>
+      <stop offset=".6" stop-color="#772740"/>
+      <stop offset=".82" stop-color="#541425"/>
+      <stop offset="1" stop-color="#350912"/>
+    </linearGradient>
+    <linearGradient id="pielOscura" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f1424"/>
+      <stop offset=".5" stop-color="#79283f"/>
+      <stop offset="1" stop-color="#46101f"/>
+    </linearGradient>
+    <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9ecc0"/>
+      <stop offset=".35" stop-color="#e0bf62"/>
+      <stop offset=".6" stop-color="#b8892a"/>
+      <stop offset=".8" stop-color="#f3dd9a"/>
+      <stop offset="1" stop-color="#8a6414"/>
+    </linearGradient>
+    <filter id="sombra" x="-40%" y="-60%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="suave" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="grano" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="4" seed="21"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="recorteCuerpo">
+      <path d="M78 178h244l16 152c1 14-9 24-24 24H86c-15 0-25-10-24-24z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#fondo)"/>
+  <rect width="400" height="400" fill="url(#luzEstudio)"/>
+  <ellipse cx="201" cy="352" rx="140" ry="17" fill="#4d2333" opacity=".25" filter="url(#sombra)"/>
+
+  <path d="M132 190V92c0-8 5-13 13-13h11c8 0 13 5 13 13v98z" fill="url(#pielOscura)"/>
+  <path d="M138 186V94c0-5 3-8 8-8h4c5 0 8 3 8 8v92z" fill="#9a4a61" opacity=".5"/>
+  <path d="M231 190V92c0-8 5-13 13-13h11c8 0 13 5 13 13v98z" fill="url(#pielOscura)"/>
+  <path d="M237 186V94c0-5 3-8 8-8h4c5 0 8 3 8 8v92z" fill="#9a4a61" opacity=".4"/>
+
+  <path d="M78 178h244l16 152c1 14-9 24-24 24H86c-15 0-25-10-24-24z" fill="url(#piel)"/>
+  <g clip-path="url(#recorteCuerpo)">
+    <rect x="50" y="150" width="310" height="240" filter="url(#grano)" opacity=".22" style="mix-blend-mode:soft-light"/>
+    <path d="M150 260c26 14 74 14 100 0M142 296c32 16 84 16 116 0" fill="none" stroke="#2f0711" stroke-width="3" opacity=".18" filter="url(#suave)"/>
+    <path d="M128 218c4 38 5 80 9 118" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".1" filter="url(#suave)"/>
+  </g>
+  <ellipse cx="200" cy="178" rx="122" ry="17" fill="#23040c"/>
+  <ellipse cx="200" cy="176" rx="118" ry="14" fill="#3c0c1a"/>
+  <path d="M82 176c20 10 216 10 236 0" fill="none" stroke="#a95b70" stroke-width="1.6" opacity=".5"/>
+  <path d="M76 316c1 12 10 20 24 20M324 316c-1 12-10 20-24 20" fill="none" stroke="#c88c9c" stroke-width="1.3" stroke-dasharray="4 5" opacity=".5"/>
+  <circle cx="149" cy="192" r="4" fill="url(#oro)"/>
+  <circle cx="251" cy="192" r="4" fill="url(#oro)"/>
+  <path d="M98 236c-5 34-4 72 2 100" fill="none" stroke="#ffdfe6" stroke-width="2.4" stroke-linecap="round" opacity=".22" filter="url(#suave)"/>
+  <path d="M304 230c3 34 2 70-3 100" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".14" filter="url(#suave)"/>
+</svg>

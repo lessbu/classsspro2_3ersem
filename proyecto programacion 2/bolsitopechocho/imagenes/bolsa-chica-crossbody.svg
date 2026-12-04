@@ -1,0 +1,76 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="titulo">
+  <title id="titulo">Bolsa chica crossbody de piel vino</title>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdfaf3"/>
+      <stop offset=".62" stop-color="#f0e4d2"/>
+      <stop offset="1" stop-color="#ddcab0"/>
+    </linearGradient>
+    <radialGradient id="luzEstudio" cx="28%" cy="14%" r="78%">
+      <stop offset="0" stop-color="#fffdf8" stop-opacity=".9"/>
+      <stop offset=".55" stop-color="#fffdf8" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#fffdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="piel" x1="0" y1="0" x2="1" y2=".15">
+      <stop offset="0" stop-color="#3b0915"/>
+      <stop offset=".18" stop-color="#621d31"/>
+      <stop offset=".42" stop-color="#8d3a54"/>
+      <stop offset=".56" stop-color="#792a43"/>
+      <stop offset=".8" stop-color="#551425"/>
+      <stop offset="1" stop-color="#2f0711"/>
+    </linearGradient>
+    <linearGradient id="pielFlap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8f3c55"/>
+      <stop offset=".5" stop-color="#6d2236"/>
+      <stop offset="1" stop-color="#471220"/>
+    </linearGradient>
+    <linearGradient id="pielCorrea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3e0c19"/>
+      <stop offset=".5" stop-color="#73253b"/>
+      <stop offset="1" stop-color="#3a0a16"/>
+    </linearGradient>
+    <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9ecc0"/>
+      <stop offset=".35" stop-color="#e0bf62"/>
+      <stop offset=".6" stop-color="#b8892a"/>
+      <stop offset=".8" stop-color="#f3dd9a"/>
+      <stop offset="1" stop-color="#8a6414"/>
+    </linearGradient>
+    <filter id="sombra" x="-40%" y="-60%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="suave" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="grano" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="41"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="recorteCuerpo">
+      <path d="M130 214h140c20 0 21 20 22 34l4 56c1 18-14 28-32 28H136c-18 0-33-10-32-28l4-56c1-14 2-34 22-34z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#fondo)"/>
+  <rect width="400" height="400" fill="url(#luzEstudio)"/>
+  <ellipse cx="200" cy="338" rx="110" ry="15" fill="#4d2333" opacity=".24" filter="url(#sombra)"/>
+
+  <path d="M132 222C110 126 290 126 268 222" fill="none" stroke="#300711" stroke-width="9" stroke-linecap="round"/>
+  <path d="M132 222C110 126 290 126 268 222" fill="none" stroke="url(#pielCorrea)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M136 214C118 134 282 134 264 214" fill="none" stroke="#a85c70" stroke-width="1.6" stroke-linecap="round" opacity=".45"/>
+  <rect x="250" y="146" width="11" height="18" rx="2.5" fill="url(#oro)" transform="rotate(18 255 155)"/>
+
+  <path d="M130 214h140c20 0 21 20 22 34l4 56c1 18-14 28-32 28H136c-18 0-33-10-32-28l4-56c1-14 2-34 22-34z" fill="url(#piel)"/>
+  <g clip-path="url(#recorteCuerpo)">
+    <rect x="85" y="200" width="235" height="150" filter="url(#grano)" opacity=".18" style="mix-blend-mode:soft-light"/>
+    <path d="M112 300c18 10 158 10 176 0" fill="none" stroke="#2d0710" stroke-width="3" opacity=".18" filter="url(#suave)"/>
+  </g>
+  <path d="M120 224c46-16 114-16 160 0l-3 44c-44 16-110 16-154 0z" fill="url(#pielFlap)"/>
+  <path d="M123 224c44-14 110-14 154 0" fill="none" stroke="#c47b8e" stroke-width="1.4" opacity=".55"/>
+  <path d="M121 264c44 14 114 14 158 0" fill="none" stroke="#a55369" stroke-width="1.3" stroke-dasharray="4 5" opacity=".55"/>
+  <rect x="183" y="242" width="34" height="24" rx="6" fill="url(#oro)"/>
+  <circle cx="200" cy="254" r="4" fill="#7e5b10"/>
+  <circle cx="200" cy="254" r="1.8" fill="#f9e8b1"/>
+  <path d="M142 234c2 22 2 44 4 66" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".12" filter="url(#suave)"/>
+  <path d="M262 230c-1 22-1 44 2 64" fill="none" stroke="#ffd9e2" stroke-width="2.2" stroke-linecap="round" opacity=".2" filter="url(#suave)"/>
+</svg>
